@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/project4
+db.username=client
+db.password=YOUR_PASSWORD_HERE

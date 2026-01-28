@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee 
+         https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+    
+    <display-name>Project4</display-name>
+    
+    <!-- Authentication Servlet -->
+    <servlet>
+        <servlet-name>AuthenticationServlet</servlet-name>
+        <servlet-class>AuthenticationServlet</servlet-class>
+    </servlet>
+    
+    <servlet-mapping>
+        <servlet-name>AuthenticationServlet</servlet-name>
+        <url-pattern>/authenticate</url-pattern>
+    </servlet-mapping>
+    
+    <!-- Root User Servlet -->
+    <servlet>
+        <servlet-name>RootUserServlet</servlet-name>
+        <servlet-class>RootUserServlet</servlet-class>
+    </servlet>
+    
+    <servlet-mapping>
+        <servlet-name>RootUserServlet</servlet-name>
+        <url-pattern>/rootuser</url-pattern>
+    </servlet-mapping>
+    
+    <!-- Client User Servlet -->
+    <servlet>
+        <servlet-name>ClientUserServlet</servlet-name>
+        <servlet-class>ClientUserServlet</servlet-class>
+    </servlet>
+    
+    <servlet-mapping>
+        <servlet-name>ClientUserServlet</servlet-name>
+        <url-pattern>/clientuser</url-pattern>
+    </servlet-mapping>
+    
+    <!-- Accountant User Servlet -->
+    <servlet>
+        <servlet-name>AccountantUserServlet</servlet-name>
+        <servlet-class>AccountantUserServlet</servlet-class>
+    </servlet>
+    
+    <servlet-mapping>
+        <servlet-name>AccountantUserServlet</servlet-name>
+        <url-pattern>/accountantuser</url-pattern>
+    </servlet-mapping>
+    
+    <!-- Welcome file -->
+    <welcome-file-list>
+        <welcome-file>authentication.html</welcome-file>
+    </welcome-file-list>
+    
+</web-app>

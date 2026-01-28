@@ -1,0 +1,31 @@
+# Compiled files
+*.class
+classes/
+
+# Dependencies
+*.jar
+
+# Properties with credentials (use .example versions)
+client.properties
+root.properties
+systemapp.properties
+theaccountant.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Screenshots
+*.png
+
+# Tomcat
+logs/
+work/
+
+# GitHub folder
+.github/
